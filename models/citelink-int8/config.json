@@ -1,0 +1,16 @@
+{
+  "labels": [
+    "O",
+    "B-CIT",
+    "I-CIT",
+    "B-REF",
+    "I-REF"
+  ],
+  "max_length": 128,
+  "backbone": "google/bert_uncased_L-4_H-256_A-4",
+  "parameters": 11106053,
+  "quantization": "int8",
+  "citation_threshold": 0.8,
+  "val_span_f1": 0.4279579446172072,
+  "model_bytes": 11308858
+}

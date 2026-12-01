@@ -1,0 +1,595 @@
+{
+  "schema": "citelink.result",
+  "schema_version": "1.1.0",
+  "generator": {
+    "name": "citelink",
+    "version": "1.1.0",
+    "model": {
+      "directory": "models/citelink-int8",
+      "backbone": "google/bert_uncased_L-4_H-256_A-4",
+      "parameters": 11106053,
+      "quantization": "int8",
+      "model_bytes": 11308858,
+      "citation_threshold": 0.8
+    }
+  },
+  "document": {
+    "source": "samples/demo.pdf",
+    "format": "pdf",
+    "engine": "pdfium",
+    "pages": 1,
+    "characters": 1008,
+    "sha256": "dbc5951de6a535fe8d72054a0bfb55110ac51d5a25fe948a81acbbb196da2f40",
+    "sections": [],
+    "references_supplied": false
+  },
+  "references": [
+    {
+      "id": "ref-1",
+      "index": 0,
+      "label": "1",
+      "kind": "bibliography",
+      "source": "detected",
+      "text": "1. Rowe A, Chen B. Lumen growth in a model chamber. Synth Biol Notes. 2020;1:1-10.",
+      "span": {
+        "start": 308,
+        "end": 390
+      },
+      "csl": {
+        "author": [
+          {
+            "family": "Rowe",
+            "given": "A"
+          },
+          {
+            "family": "Chen",
+            "given": "B."
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2020
+            ]
+          ]
+        },
+        "title": "Lumen growth in a model chamber",
+        "container-title": "Synth Biol Notes.",
+        "volume": "1",
+        "page": "1-10",
+        "type": "article-journal",
+        "id": "ref-1",
+        "citation-label": "1"
+      },
+      "parse_confidence": 1.0,
+      "cited_count": 1
+    },
+    {
+      "id": "ref-2",
+      "index": 1,
+      "label": "2",
+      "kind": "bibliography",
+      "source": "detected",
+      "text": "2. Patel RJ. Control of a model chamber. Test Reports. 2001;122:829.",
+      "span": {
+        "start": 391,
+        "end": 459
+      },
+      "csl": {
+        "author": [
+          {
+            "family": "Patel",
+            "given": "RJ"
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2001
+            ]
+          ]
+        },
+        "title": "Control of a model chamber",
+        "container-title": "Test Reports.",
+        "volume": "122",
+        "page": "829",
+        "type": "article-journal",
+        "id": "ref-2",
+        "citation-label": "2"
+      },
+      "parse_confidence": 1.0,
+      "cited_count": 1
+    },
+    {
+      "id": "ref-3",
+      "index": 2,
+      "label": "3",
+      "kind": "bibliography",
+      "source": "detected",
+      "text": "3. Ortega KA. Onset of enzyme-like expression in a model. Synth Biol. 2002;66:906-916.",
+      "span": {
+        "start": 460,
+        "end": 546
+      },
+      "csl": {
+        "author": [
+          {
+            "family": "Ortega",
+            "given": "KA"
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2002
+            ]
+          ]
+        },
+        "title": "Onset of enzyme-like expression in a model",
+        "container-title": "Synth Biol.",
+        "volume": "66",
+        "page": "906-916",
+        "type": "article-journal",
+        "id": "ref-3",
+        "citation-label": "3"
+      },
+      "parse_confidence": 1.0,
+      "cited_count": 1
+    },
+    {
+      "id": "ref-4",
+      "index": 3,
+      "label": "4",
+      "kind": "bibliography",
+      "source": "detected",
+      "text": "4. Kim JM. The overlooked unit. Model Reports. 2010;140:489.",
+      "span": {
+        "start": 547,
+        "end": 607
+      },
+      "csl": {
+        "author": [
+          {
+            "family": "Kim",
+            "given": "JM"
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2010
+            ]
+          ]
+        },
+        "title": "The overlooked unit",
+        "container-title": "Model Reports.",
+        "volume": "140",
+        "page": "489",
+        "type": "article-journal",
+        "id": "ref-4",
+        "citation-label": "4"
+      },
+      "parse_confidence": 1.0,
+      "cited_count": 1
+    },
+    {
+      "id": "ref-5",
+      "index": 4,
+      "label": "5",
+      "kind": "bibliography",
+      "source": "detected",
+      "text": "5. Okada Y. Mapping the model fluid. J Model Res. 2024;17:237.",
+      "span": {
+        "start": 608,
+        "end": 670
+      },
+      "csl": {
+        "author": [
+          {
+            "family": "Okada",
+            "given": "Y."
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2024
+            ]
+          ]
+        },
+        "title": "Mapping the model fluid",
+        "container-title": "J Model Res.",
+        "volume": "17",
+        "page": "237",
+        "type": "article-journal",
+        "id": "ref-5",
+        "citation-label": "5"
+      },
+      "parse_confidence": 1.0,
+      "cited_count": 1
+    },
+    {
+      "id": "ref-6",
+      "index": 5,
+      "label": "6",
+      "kind": "bibliography",
+      "source": "detected",
+      "text": "6. Smith J, Lee A. A bracketed citation. Synth J. 2018;13:e1.",
+      "span": {
+        "start": 671,
+        "end": 732
+      },
+      "csl": {
+        "author": [
+          {
+            "family": "Smith",
+            "given": "J"
+          },
+          {
+            "family": "Lee",
+            "given": "A. A"
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2018
+            ]
+          ]
+        },
+        "title": "A bracketed citation",
+        "container-title": "Synth J.",
+        "volume": "13",
+        "page": "e1",
+        "type": "article-journal",
+        "id": "ref-6",
+        "citation-label": "6"
+      },
+      "parse_confidence": 1.0,
+      "cited_count": 1
+    },
+    {
+      "id": "ref-7",
+      "index": 6,
+      "label": "7",
+      "kind": "bibliography",
+      "source": "detected",
+      "text": "7. Jones P. Unused entry. Journal. 2017;1:1.",
+      "span": {
+        "start": 733,
+        "end": 777
+      },
+      "csl": {
+        "author": [
+          {
+            "family": "Jones",
+            "given": "P."
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2017
+            ]
+          ]
+        },
+        "title": "Unused entry",
+        "container-title": "Journal",
+        "volume": "1",
+        "page": "1",
+        "type": "article-journal",
+        "id": "ref-7",
+        "citation-label": "7"
+      },
+      "parse_confidence": 1.0,
+      "cited_count": 0
+    },
+    {
+      "id": "ref-8",
+      "index": 7,
+      "label": "8",
+      "kind": "bibliography",
+      "source": "detected",
+      "text": "8. Ada K. Another bracketed citation. Journal. 2016;2:2.",
+      "span": {
+        "start": 778,
+        "end": 834
+      },
+      "csl": {
+        "author": [
+          {
+            "family": "Ada",
+            "given": "K."
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2016
+            ]
+          ]
+        },
+        "title": "Another bracketed citation",
+        "container-title": "Journal",
+        "volume": "2",
+        "page": "2",
+        "type": "article-journal",
+        "id": "ref-8",
+        "citation-label": "8"
+      },
+      "parse_confidence": 1.0,
+      "cited_count": 1
+    },
+    {
+      "id": "ref-9",
+      "index": 8,
+      "label": null,
+      "kind": "bibliography",
+      "source": "detected",
+      "text": "Allen, C. H. (2020). A co-cited narrative target. Journal, 22, 231-250.",
+      "span": {
+        "start": 835,
+        "end": 906
+      },
+      "csl": {
+        "author": [
+          {
+            "family": "Allen",
+            "given": "C. H."
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2020
+            ]
+          ]
+        },
+        "title": "A co-cited narrative target",
+        "container-title": "Journal",
+        "volume": "22",
+        "page": "231-250",
+        "type": "article-journal",
+        "id": "ref-9"
+      },
+      "parse_confidence": 1.0,
+      "cited_count": 1
+    },
+    {
+      "id": "ref-10",
+      "index": 9,
+      "label": null,
+      "kind": "bibliography",
+      "source": "detected",
+      "text": "Ng, B. (2019). A narrative target. Journal, 1, 1-5.",
+      "span": {
+        "start": 907,
+        "end": 958
+      },
+      "csl": {
+        "author": [
+          {
+            "family": "Ng",
+            "given": "B."
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2019
+            ]
+          ]
+        },
+        "title": "A narrative target",
+        "container-title": "Journal",
+        "volume": "1",
+        "page": "1-5",
+        "type": "article-journal",
+        "id": "ref-10"
+      },
+      "parse_confidence": 1.0,
+      "cited_count": 1
+    },
+    {
+      "id": "ref-11",
+      "index": 10,
+      "label": "Ada99",
+      "kind": "bibliography",
+      "source": "detected",
+      "text": "[Ada99] Ada, K. A short alphabetic target. 1899.",
+      "span": {
+        "start": 959,
+        "end": 1007
+      },
+      "csl": {
+        "author": [
+          {
+            "family": "Ada",
+            "given": "K. A"
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              1899
+            ]
+          ]
+        },
+        "title": "A short alphabetic target. 1899",
+        "type": "article",
+        "id": "ref-11",
+        "citation-label": "Ada99"
+      },
+      "parse_confidence": 0.75,
+      "cited_count": 1
+    }
+  ],
+  "citations": [
+    {
+      "id": "cit-1",
+      "text": "1,2",
+      "span": {
+        "start": 84,
+        "end": 87
+      },
+      "style": "superscript",
+      "confidence": 0.94,
+      "detector": "rules",
+      "reference_ids": [
+        "ref-1",
+        "ref-2"
+      ],
+      "links": [
+        {
+          "reference_id": "ref-1",
+          "confidence": 0.98,
+          "via": "1"
+        },
+        {
+          "reference_id": "ref-2",
+          "confidence": 0.98,
+          "via": "2"
+        }
+      ]
+    },
+    {
+      "id": "cit-2",
+      "text": "3-5",
+      "span": {
+        "start": 129,
+        "end": 132
+      },
+      "style": "superscript",
+      "confidence": 0.94,
+      "detector": "rules",
+      "reference_ids": [
+        "ref-3",
+        "ref-4",
+        "ref-5"
+      ],
+      "links": [
+        {
+          "reference_id": "ref-3",
+          "confidence": 0.98,
+          "via": "3"
+        },
+        {
+          "reference_id": "ref-4",
+          "confidence": 0.98,
+          "via": "4"
+        },
+        {
+          "reference_id": "ref-5",
+          "confidence": 0.98,
+          "via": "5"
+        }
+      ]
+    },
+    {
+      "id": "cit-3",
+      "text": "[6, 8]",
+      "span": {
+        "start": 170,
+        "end": 176
+      },
+      "style": "numeric_bracket",
+      "confidence": 0.97,
+      "detector": "rules",
+      "reference_ids": [
+        "ref-6",
+        "ref-8"
+      ],
+      "links": [
+        {
+          "reference_id": "ref-6",
+          "confidence": 0.98,
+          "via": "6"
+        },
+        {
+          "reference_id": "ref-8",
+          "confidence": 0.98,
+          "via": "8"
+        }
+      ]
+    },
+    {
+      "id": "cit-4",
+      "text": "(Allen et al., 2020)",
+      "span": {
+        "start": 187,
+        "end": 207
+      },
+      "style": "author_year",
+      "confidence": 0.935,
+      "detector": "rules",
+      "reference_ids": [
+        "ref-9"
+      ],
+      "links": [
+        {
+          "reference_id": "ref-9",
+          "confidence": 0.94,
+          "via": "Allen et al. 2020"
+        }
+      ]
+    },
+    {
+      "id": "cit-5",
+      "text": "Ng et al. (2019)",
+      "span": {
+        "start": 239,
+        "end": 255
+      },
+      "style": "narrative",
+      "confidence": 0.92,
+      "detector": "rules",
+      "reference_ids": [
+        "ref-10"
+      ],
+      "links": [
+        {
+          "reference_id": "ref-10",
+          "confidence": 0.94,
+          "via": "Ng et al. 2019"
+        }
+      ]
+    },
+    {
+      "id": "cit-6",
+      "text": "[Ada99]",
+      "span": {
+        "start": 288,
+        "end": 295
+      },
+      "style": "alphanumeric",
+      "confidence": 0.94,
+      "detector": "rules",
+      "reference_ids": [
+        "ref-11"
+      ],
+      "links": [
+        {
+          "reference_id": "ref-11",
+          "confidence": 0.98,
+          "via": "Ada99"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "references": 11,
+    "citations": 6,
+    "linked_citations": 6,
+    "uncited_references": [
+      "ref-7"
+    ],
+    "styles": {
+      "superscript": 2,
+      "numeric_bracket": 1,
+      "author_year": 1,
+      "narrative": 1,
+      "alphanumeric": 1
+    }
+  },
+  "warnings": []
+}

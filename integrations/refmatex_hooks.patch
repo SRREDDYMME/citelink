@@ -1,0 +1,252 @@
+diff -ruN a/RefMateX.spec b/RefMateX.spec
+--- a/RefMateX.spec
++++ b/RefMateX.spec
+@@ -11,6 +11,7 @@
+     ('plugins', 'plugins'),
+     ('services', 'services'),
+     ('config.py', '.'),
++    ('citelink', 'citelink'),  # CiteLink package + models/citelink-int8 (11.3 MB int8 ONNX)
+ ]
+ 
+ hiddenimports = [
+@@ -30,12 +31,21 @@
+     'ui.ai_report_progress',
+     'core.citation_engine',
+     'core.document_parser',
++    'core.citelink_bridge',
++    'citelink', 'citelink.api', 'citelink.pipeline', 'citelink.ingest', 'citelink.office',
++    'citelink.jsoninput', 'citelink.refparse', 'citelink.export', 'citelink.tagger',
++    'citelink.wordpiece', 'citelink.citations', 'citelink.references', 'citelink.linking',
++    'onnxruntime', 'numpy', 'pypdfium2', 'pypdfium2_raw',
+ ]
+ 
++from PyInstaller.utils.hooks import collect_data_files, collect_dynamic_libs
++added_binaries = collect_dynamic_libs('onnxruntime') + collect_dynamic_libs('pypdfium2_raw')  # libpdfium (BSD-3-Clause)
++added_datas += collect_data_files('pypdfium2') + collect_data_files('pypdfium2_raw')  # version.json files
++
+ a = Analysis(
+     ['refmatex.py'],
+     pathex=[],
+-    binaries=[],
++    binaries=added_binaries,
+     datas=added_datas,
+     hiddenimports=hiddenimports,
+     hookspath=[],
+diff -ruN a/core/citation_integrity.py b/core/citation_integrity.py
+--- a/core/citation_integrity.py
++++ b/core/citation_integrity.py
+@@ -49,6 +49,8 @@
+     stale_details: list[dict] = field(default_factory=list)
+     ok: bool = True
+     error: str = ""
++    # CiteLink checks on the text itself (works for manuscripts not written in RefMateX).
++    content_checks: dict = field(default_factory=dict)
+ 
+     def summary_lines(self) -> list[str]:
+         lines = [
+@@ -65,6 +67,7 @@
+             )
+         if not self.missing_rids and not self.missing_ref_ids and not self.stale_ref_ids:
+             lines.append("All citations match the library.")
++        lines.extend(self.content_checks.get("summary") or [])
+         return lines
+ 
+ 
+@@ -199,6 +202,16 @@
+                                 "title": ref.get("title", ""),
+                             })
+ 
++        if doc_path:
++            try:
++                from core import citelink_bridge
++
++                report.content_checks = citelink_bridge.integrity_report(doc_path, db)
++            except ImportError:
++                pass
++            except Exception as exc:  # content checks must not break the RID check
++                report.content_checks = {"ok": False, "error": str(exc)}
++
+         report.ok = not report.error
+     except Exception as exc:
+         report.ok = False
+diff -ruN a/core/document_parser.py b/core/document_parser.py
+--- a/core/document_parser.py
++++ b/core/document_parser.py
+@@ -201,6 +201,10 @@
+     start: int
+     end: int
+     kind: str = "author_year"
++    # Filled by CiteLink: the cited work's reference-list entry as a refs row
++    # (title, authors, year, journal, doi, ...), so import keeps full metadata.
++    title: str = ""
++    reference: dict = field(default_factory=dict)
+ 
+     def to_dict(self) -> dict:
+         return asdict(self)
+@@ -277,7 +281,7 @@
+         return None
+     best: Optional[int] = None
+     for row in db.conn.execute(
+-        "SELECT id, authors, year FROM refs WHERE trash = 0 OR trash IS NULL"
++        "SELECT id, authors, year FROM refs"  # deleted refs live in the separate trash table
+     ).fetchall():
+         ref = dict(row)
+         ref_year = str(ref.get("year") or "").strip()
+@@ -390,6 +394,42 @@
+     return found
+ 
+ 
++def _citelink_unmapped(db, body_text: str, doc_path=None):
++    """Unmapped citations found by CiteLink, one per cited work not in the library.
++
++    Returns (items, citation_count), or None when CiteLink is not bundled, so
++    the regex fallback below keeps working.
++    """
++    try:
++        from core import citelink_bridge
++    except ImportError:
++        return None
++    source = None
++    if doc_path and Path(doc_path).suffix.lower() in {".docx", ".docm", ".dotx", ".dotm", ".doc", ".odt", ".rtf"} and Path(doc_path).is_file():
++        source = Path(doc_path)  # the file keeps superscripts, footnotes and Zotero/Mendeley fields
++    if source is None and not (body_text or "").strip():
++        return None
++    try:
++        report = citelink_bridge.analyze(source if source is not None else body_text, db)
++    except Exception:
++        return None
++    items = [
++        UnmappedReference(
++            text=u["text"],
++            author_hint=u.get("author_hint") or "",
++            year_hint=u.get("year_hint") or "",
++            start=int(u.get("start", -1)),
++            end=int(u.get("end", -1)),
++            kind=u.get("kind") or "author_year",
++            title=u.get("title") or "",
++            reference=u.get("reference") or {},
++        )
++        for u in report["unmapped_references"]
++        if u.get("first_occurrence")
++    ]
++    return items, report["citation_count"]
++
++
+ def scan_document_for_citations() -> dict:
+     """
+     Scan the active Word document via win32com (Windows only).
+@@ -526,6 +566,7 @@
+         *,
+         body_text: str = "",
+         com_scan: Optional[dict] = None,
++        doc_path: str | Path | None = None,
+     ) -> DocumentSyncReport:
+         report = DocumentSyncReport()
+         if com_scan and not com_scan.get("ok") and com_scan.get("error"):
+@@ -633,8 +674,14 @@
+                 )
+             )
+ 
+-        # Unmapped author–year and plain numeric cites in body (outside content controls)
+-        if body_text:
++        # Unmapped cites in the body (outside content controls): CiteLink when
++        # bundled (all citation styles, with the cited work's metadata), else regex.
++        found = _citelink_unmapped(self.db, body_text, doc_path) if (body_text or doc_path) else None
++        if found is not None:
++            items, count = found
++            report.unmapped_references.extend(items)
++            report.total_body_citations = count
++        elif body_text:
+             body_unmapped = _find_author_year_in_text(body_text, covered_spans)
+             for item in body_unmapped:
+                 if _match_ref_by_author_year(self.db, item.author_hint, item.year_hint):
+@@ -676,7 +723,8 @@
+         for item in items:
+             author = str(item.get("author_hint") or item.get("author") or "").strip()
+             year = str(item.get("year_hint") or item.get("year") or "").strip()
+-            if not author:
++            reference = dict(item.get("reference") or {})
++            if not author and not reference:
+                 skipped.append(item)
+                 continue
+             existing = _match_ref_by_author_year(self.db, author, year)
+@@ -684,13 +732,14 @@
+                 skipped.append({**item, "existing_id": existing})
+                 continue
+             title = str(item.get("title") or f"Imported citation ({author}, {year})").strip()
+-            ref_data = {
++            ref_data = reference or {
+                 "title": title,
+                 "authors": author,
+                 "year": year,
+                 "type": "article",
+-                "library": library,
+             }
++            ref_data["library"] = library
++            ref_data["title"] = ref_data.get("title") or title
+             ref_id = self.db.insert(ref_data)
+             record_citation_snapshot(self.db, ref_id)
+             row = self.db.get_by_id(ref_id)
+@@ -739,7 +788,7 @@
+             body_text = body_text or str(file_scan.get("body_text") or "")
+     com_scan = run_com_scan_safe() if use_com else None
+     engine = DocumentSyncEngine(db, style_manager, format_intext_fn=format_intext_fn)
+-    report = engine.analyze(payload, style_csl, body_text=body_text, com_scan=com_scan)
++    report = engine.analyze(payload, style_csl, body_text=body_text, com_scan=com_scan, doc_path=doc_path)
+     result = report.to_dict()
+     if payload.get("legacy_refmaster_count"):
+         result["legacy_refmaster_count"] = payload["legacy_refmaster_count"]
+diff -ruN a/plugins/word/word_server.py b/plugins/word/word_server.py
+--- a/plugins/word/word_server.py
++++ b/plugins/word/word_server.py
+@@ -321,6 +321,16 @@
+         parsed = urlparse(self.path)
+         path = parsed.path.lstrip("/")
+ 
++        if path.startswith("api/citelink/"):
++            try:
++                from core import citelink_bridge
++            except ImportError:
++                self._json({"ok": False, "error": "CiteLink is not bundled with this build."})
++                return
++            result = citelink_bridge.handle_post(path, self._read_json_body(), db)
++            self._json(result or {"ok": False, "error": f"unknown route {path}"})
++            return
++
+         if path == "api/scan/refresh":
+             body = self._read_json_body()
+             style = _set_active_style(body.get("style") or _active_style())
+@@ -398,6 +408,7 @@
+                 "missing_ref_ids": report.missing_ref_ids,
+                 "stale_ref_ids": report.stale_ref_ids,
+                 "stale_details": report.stale_details,
++                "content_checks": report.content_checks,
+                 "summary": report.summary_lines(),
+             })
+             return
+@@ -973,6 +984,12 @@
+         print(f"DEBUG: CSL index cached ({len(style_manager.get_user_selected())} selected styles)")
+     except RuntimeError as exc:
+         print(f"DEBUG: CSL index fetch deferred/offline: {exc}")
++    try:
++        from core import citelink_bridge
++
++        citelink_bridge.warm_up()  # loads the 11 MB ONNX model in the background
++    except Exception as exc:
++        print(f"DEBUG: CiteLink unavailable: {exc}")
+     server = HTTPServer(("localhost", PORT), Handler)
+     print(f"\nRefMateX Server running on http://localhost:{PORT}")
+     try:
+diff -ruN a/requirements.txt b/requirements.txt
+--- a/requirements.txt
++++ b/requirements.txt
+@@ -9,5 +9,7 @@
+ Pillow>=10.0.0
+ requests>=2.31.0
+ beautifulsoup4>=4.12.0
+-
+-
++# CiteLink (offline citation/reference linking; no torch)
++numpy>=1.24
++onnxruntime>=1.17
++pypdfium2>=4.30  # PDF layout engine (Apache-2.0 / BSD-3-Clause)

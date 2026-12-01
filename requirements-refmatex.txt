@@ -1,0 +1,6 @@
+# What CiteLink adds to RefMateX's requirements.txt (RefMateX already has
+# pypdf>=4.0.0 and lxml). No torch, no transformers. All permissive licences
+# (MIT, BSD-3-Clause, Apache-2.0); see LICENSES.md.
+numpy>=1.24
+onnxruntime>=1.17
+pypdfium2>=4.30

@@ -1,0 +1,4 @@
+-r requirements.txt
+# Test-only (MIT licences).
+pytest>=8.0
+jsonschema>=4.0

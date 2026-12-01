@@ -1,0 +1,527 @@
+[
+ {
+  "group": [
+   0.562,
+   0.5,
+   0.529
+  ],
+  "link": [
+   0.76,
+   0.565,
+   0.648
+  ],
+  "pred_cites": 130,
+  "gold_cites": 146,
+  "pred_refs": 53,
+  "gold_refs": 57,
+  "refs_mapped": 52,
+  "pmcid": "PMC13760347",
+  "journal": "IMA Fungus",
+  "style": "",
+  "seconds": 0.34
+ },
+ {
+  "group": [
+   0.34,
+   0.53,
+   0.414
+  ],
+  "link": [
+   0.88,
+   0.792,
+   0.834
+  ],
+  "pred_cites": 103,
+  "gold_cites": 66,
+  "pred_refs": 52,
+  "gold_refs": 59,
+  "refs_mapped": 49,
+  "pmcid": "PMC13774972",
+  "journal": "MycoKeys",
+  "style": "",
+  "seconds": 0.25
+ },
+ {
+  "group": [
+   0.718,
+   0.549,
+   0.622
+  ],
+  "link": [
+   0.898,
+   0.65,
+   0.754
+  ],
+  "pred_cites": 124,
+  "gold_cites": 162,
+  "pred_refs": 92,
+  "gold_refs": 102,
+  "refs_mapped": 87,
+  "pmcid": "PMC13788439",
+  "journal": "IMA Fungus",
+  "style": "",
+  "seconds": 0.32
+ },
+ {
+  "group": [
+   0.783,
+   0.711,
+   0.745
+  ],
+  "link": [
+   0.912,
+   0.767,
+   0.833
+  ],
+  "pred_cites": 129,
+  "gold_cites": 142,
+  "pred_refs": 69,
+  "gold_refs": 73,
+  "refs_mapped": 67,
+  "pmcid": "PMC13788440",
+  "journal": "MycoKeys",
+  "style": "",
+  "seconds": 0.21
+ },
+ {
+  "group": [
+   0.636,
+   0.636,
+   0.636
+  ],
+  "link": [
+   0.908,
+   0.848,
+   0.877
+  ],
+  "pred_cites": 44,
+  "gold_cites": 44,
+  "pred_refs": 58,
+  "gold_refs": 56,
+  "refs_mapped": 55,
+  "pmcid": "PMC13793903",
+  "journal": "MycoKeys",
+  "style": "",
+  "seconds": 0.13
+ },
+ {
+  "group": [
+   0.867,
+   0.723,
+   0.789
+  ],
+  "link": [
+   0.951,
+   0.777,
+   0.855
+  ],
+  "pred_cites": 196,
+  "gold_cites": 235,
+  "pred_refs": 149,
+  "gold_refs": 151,
+  "refs_mapped": 148,
+  "pmcid": "PMC13787186",
+  "journal": "PeerJ",
+  "style": "",
+  "seconds": 0.38
+ },
+ {
+  "group": [
+   0.829,
+   0.773,
+   0.8
+  ],
+  "link": [
+   0.94,
+   0.825,
+   0.879
+  ],
+  "pred_cites": 82,
+  "gold_cites": 88,
+  "pred_refs": 71,
+  "gold_refs": 79,
+  "refs_mapped": 71,
+  "pmcid": "PMC13788811",
+  "journal": "PeerJ",
+  "style": "",
+  "seconds": 0.17
+ },
+ {
+  "group": [
+   0.882,
+   0.72,
+   0.793
+  ],
+  "link": [
+   1.0,
+   0.789,
+   0.882
+  ],
+  "pred_cites": 76,
+  "gold_cites": 93,
+  "pred_refs": 65,
+  "gold_refs": 73,
+  "refs_mapped": 65,
+  "pmcid": "PMC13811360",
+  "journal": "PeerJ",
+  "style": "",
+  "seconds": 0.13
+ },
+ {
+  "group": [
+   0.781,
+   0.663,
+   0.717
+  ],
+  "link": [
+   0.969,
+   0.782,
+   0.865
+  ],
+  "pred_cites": 73,
+  "gold_cites": 86,
+  "pred_refs": 94,
+  "gold_refs": 104,
+  "refs_mapped": 94,
+  "pmcid": "PMC13813953",
+  "journal": "PeerJ",
+  "style": "",
+  "seconds": 0.26
+ },
+ {
+  "group": [
+   0.733,
+   0.072,
+   0.131
+  ],
+  "link": [
+   1.0,
+   0.092,
+   0.169
+  ],
+  "pred_cites": 15,
+  "gold_cites": 153,
+  "pred_refs": 153,
+  "gold_refs": 154,
+  "refs_mapped": 151,
+  "pmcid": "PMC13793832",
+  "journal": "Frontiers in Neuroscience",
+  "style": "",
+  "seconds": 0.16
+ },
+ {
+  "group": [
+   0.4,
+   0.061,
+   0.105
+  ],
+  "link": [
+   0.667,
+   0.067,
+   0.121
+  ],
+  "pred_cites": 15,
+  "gold_cites": 99,
+  "pred_refs": 7,
+  "gold_refs": 109,
+  "refs_mapped": 7,
+  "pmcid": "PMC13789945",
+  "journal": "Frontiers in Neuroscience",
+  "style": "",
+  "seconds": 0.16
+ },
+ {
+  "group": [
+   1.0,
+   0.148,
+   0.257
+  ],
+  "link": [
+   1.0,
+   0.113,
+   0.202
+  ],
+  "pred_cites": 9,
+  "gold_cites": 61,
+  "pred_refs": 54,
+  "gold_refs": 59,
+  "refs_mapped": 53,
+  "pmcid": "PMC13534572",
+  "journal": "Scientific Reports",
+  "style": "",
+  "seconds": 0.11
+ },
+ {
+  "group": [
+   0.647,
+   0.468,
+   0.543
+  ],
+  "link": [
+   0.915,
+   0.632,
+   0.748
+  ],
+  "pred_cites": 34,
+  "gold_cites": 47,
+  "pred_refs": 42,
+  "gold_refs": 47,
+  "refs_mapped": 38,
+  "pmcid": "PMC13639828",
+  "journal": "Journal of Advanced Nursing",
+  "style": "",
+  "seconds": 0.11
+ },
+ {
+  "group": [
+   0.863,
+   0.758,
+   0.807
+  ],
+  "link": [
+   0.878,
+   0.798,
+   0.836
+  ],
+  "pred_cites": 80,
+  "gold_cites": 91,
+  "pred_refs": 70,
+  "gold_refs": 70,
+  "refs_mapped": 70,
+  "pmcid": "PMC13651426",
+  "journal": "BMC Biology",
+  "style": "",
+  "seconds": 0.17
+ },
+ {
+  "group": [
+   0.814,
+   0.781,
+   0.797
+  ],
+  "link": [
+   0.836,
+   0.955,
+   0.892
+  ],
+  "pred_cites": 70,
+  "gold_cites": 73,
+  "pred_refs": 98,
+  "gold_refs": 96,
+  "refs_mapped": 96,
+  "pmcid": "PMC13656477",
+  "journal": "BMC Biology",
+  "style": "",
+  "seconds": 0.13
+ },
+ {
+  "group": [
+   0.659,
+   0.609,
+   0.633
+  ],
+  "link": [
+   0.941,
+   0.722,
+   0.817
+  ],
+  "pred_cites": 85,
+  "gold_cites": 92,
+  "pred_refs": 44,
+  "gold_refs": 46,
+  "refs_mapped": 43,
+  "pmcid": "PMC13661767",
+  "journal": "Journal of Advanced Nursing",
+  "style": "",
+  "seconds": 0.16
+ },
+ {
+  "group": [
+   0.333,
+   0.009,
+   0.018
+  ],
+  "link": [
+   0.333,
+   0.007,
+   0.013
+  ],
+  "pred_cites": 3,
+  "gold_cites": 108,
+  "pred_refs": 39,
+  "gold_refs": 97,
+  "refs_mapped": 35,
+  "pmcid": "PMC13728430",
+  "journal": "Cell reports",
+  "style": "",
+  "seconds": 0.24
+ },
+ {
+  "group": [
+   0.576,
+   0.731,
+   0.644
+  ],
+  "link": [
+   0.676,
+   0.912,
+   0.777
+  ],
+  "pred_cites": 66,
+  "gold_cites": 52,
+  "pred_refs": 65,
+  "gold_refs": 62,
+  "refs_mapped": 62,
+  "pmcid": "PMC13730461",
+  "journal": "Cell reports",
+  "style": "",
+  "seconds": 0.15
+ },
+ {
+  "group": [
+   0.2,
+   0.023,
+   0.041
+  ],
+  "link": [
+   0.2,
+   0.023,
+   0.041
+  ],
+  "pred_cites": 10,
+  "gold_cites": 87,
+  "pred_refs": 86,
+  "gold_refs": 81,
+  "refs_mapped": 77,
+  "pmcid": "PMC13784379",
+  "journal": "Jewish Culture and History",
+  "style": "",
+  "seconds": 0.15
+ },
+ {
+  "group": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "link": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pred_cites": 6,
+  "gold_cites": 90,
+  "pred_refs": 0,
+  "gold_refs": 85,
+  "refs_mapped": 0,
+  "pmcid": "PMC13785141",
+  "journal": "The Journal of Value Inquiry",
+  "style": "",
+  "seconds": 0.08
+ },
+ {
+  "group": [
+   0.925,
+   0.865,
+   0.894
+  ],
+  "link": [
+   0.926,
+   0.878,
+   0.901
+  ],
+  "pred_cites": 146,
+  "gold_cites": 156,
+  "pred_refs": 127,
+  "gold_refs": 124,
+  "refs_mapped": 97,
+  "pmcid": "PMC13794706",
+  "journal": "Psychiatry, Psychology, and Law",
+  "style": "",
+  "seconds": 0.08
+ },
+ {
+  "group": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "link": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pred_cites": 17,
+  "gold_cites": 102,
+  "pred_refs": 37,
+  "gold_refs": 62,
+  "refs_mapped": 36,
+  "pmcid": "PMC13795271",
+  "journal": "English Studies (Amsterdam, Netherlands)",
+  "style": "",
+  "seconds": 0.14
+ },
+ {
+  "group": [
+   0.938,
+   0.968,
+   0.952
+  ],
+  "link": [
+   0.95,
+   0.974,
+   0.962
+  ],
+  "pred_cites": 32,
+  "gold_cites": 31,
+  "pred_refs": 25,
+  "gold_refs": 24,
+  "refs_mapped": 24,
+  "pmcid": "PMC13796050",
+  "journal": "Scientific Reports",
+  "style": "",
+  "seconds": 0.15
+ },
+ {
+  "group": [
+   0.889,
+   0.286,
+   0.432
+  ],
+  "link": [
+   0.944,
+   0.298,
+   0.453
+  ],
+  "pred_cites": 18,
+  "gold_cites": 56,
+  "pred_refs": 18,
+  "gold_refs": 56,
+  "refs_mapped": 18,
+  "pmcid": "PMC13808973",
+  "journal": "Frontiers in Psychology",
+  "style": "",
+  "seconds": 0.31
+ },
+ {
+  "group": [
+   0.786,
+   0.204,
+   0.324
+  ],
+  "link": [
+   1.0,
+   0.203,
+   0.337
+  ],
+  "pred_cites": 14,
+  "gold_cites": 54,
+  "pred_refs": 13,
+  "gold_refs": 63,
+  "refs_mapped": 13,
+  "pmcid": "PMC13809126",
+  "journal": "Frontiers in Psychology",
+  "style": "",
+  "seconds": 0.07
+ }
+]

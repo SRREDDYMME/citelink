@@ -1,0 +1,20 @@
+CiteLink int8 ONNX tagger (models/citelink-int8/)
+
+Copyright (C) 2026 Phase Innovation Tecnologies Pvt Ltd
+Dual-licensed: AGPL-3.0-or-later OR a commercial licence
+(see the repository LICENSE and COMMERCIAL-LICENSE.md).
+
+This directory contains a fine-tuned, dynamically quantized int8 ONNX
+derivative of google/bert_uncased_L-4_H-256_A-4, which is licensed under
+the Apache License 2.0.
+
+  Copyright 2018 The Google AI Language Team Authors
+  https://github.com/google-research/bert
+  https://huggingface.co/google/bert_uncased_L-4_H-256_A-4
+
+  Licensed under the Apache License, Version 2.0. A copy is in
+  licenses/Apache-2.0.txt at the repository root. See also the root
+  NOTICE file.
+
+Only weights and the tokenizer vocabulary are distributed here. The
+PubMed Central Open Access texts used for fine-tuning are not included.

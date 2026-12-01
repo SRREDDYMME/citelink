@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://citelink.local/schemas/citelink-result-v1.schema.json",
+  "title": "CiteLink result, schema version 1",
+  "description": "Citations and references found in one document, and the links between them. Offsets are Unicode code point indices into the extracted document text. Within major version 1 fields are only added, never removed or renamed.",
+  "type": "object",
+  "required": ["schema", "schema_version", "generator", "document", "references", "citations", "summary"],
+  "properties": {
+    "schema": {"const": "citelink.result"},
+    "schema_version": {"type": "string", "pattern": "^1\\.\\d+\\.\\d+$"},
+    "generator": {
+      "type": "object",
+      "required": ["name", "version"],
+      "properties": {
+        "name": {"const": "citelink"},
+        "version": {"type": "string"},
+        "model": {
+          "type": ["object", "null"],
+          "description": "The ONNX tagger used, or null for rules only."
+        }
+      }
+    },
+    "document": {
+      "type": "object",
+      "required": ["format", "characters", "sha256"],
+      "properties": {
+        "source": {"type": ["string", "null"]},
+        "format": {"type": ["string", "null"], "description": "pdf, docx, docm, dotx, dotm, doc, odt, rtf, html, markdown, json, text"},
+        "engine": {"type": ["string", "null"]},
+        "pages": {"type": ["integer", "null"]},
+        "characters": {"type": "integer", "minimum": 0},
+        "sha256": {"type": "string", "description": "SHA-256 of the extracted text (UTF-8), to check offsets against your copy"},
+        "sections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["start", "end"],
+            "properties": {"title": {"type": ["string", "null"]}, "start": {"type": "integer"}, "end": {"type": "integer"}}
+          }
+        },
+        "references_supplied": {"type": "boolean"},
+        "content_controls": {
+          "type": "array",
+          "description": "Since 1.1.0. Word content controls (w:sdt) that carry a tag, e.g. RefMateX_Cite (library ids in title) or MENDELEY_CITATION_v3_*.",
+          "items": {
+            "type": "object",
+            "required": ["start", "end", "tag"],
+            "properties": {"start": {"type": "integer"}, "end": {"type": "integer"}, "tag": {"type": "string"}, "title": {"type": "string"}, "text": {"type": "string"}}
+          }
+        },
+        "text": {"type": "string", "description": "Only with include_text"}
+      }
+    },
+    "references": {"type": "array", "items": {"$ref": "#/$defs/reference"}},
+    "citations": {"type": "array", "items": {"$ref": "#/$defs/citation"}},
+    "summary": {
+      "type": "object",
+      "required": ["references", "citations", "linked_citations", "uncited_references", "styles"],
+      "properties": {
+        "references": {"type": "integer"},
+        "citations": {"type": "integer"},
+        "linked_citations": {"type": "integer"},
+        "uncited_references": {"type": "array", "items": {"type": "string"}},
+        "styles": {"type": "object", "additionalProperties": {"type": "integer"}}
+      }
+    },
+    "warnings": {"type": "array", "items": {"type": "string"}}
+  },
+  "$defs": {
+    "span": {
+      "type": "object",
+      "required": ["start", "end"],
+      "properties": {
+        "start": {"type": "integer", "minimum": 0},
+        "end": {"type": "integer", "minimum": 0},
+        "section": {"type": "integer", "description": "Index into document.sections (JSON input)"},
+        "section_start": {"type": "integer"},
+        "section_end": {"type": "integer"}
+      }
+    },
+    "reference": {
+      "type": "object",
+      "required": ["id", "index", "kind", "source", "text", "csl", "parse_confidence", "cited_count"],
+      "properties": {
+        "id": {"type": "string", "description": "Stable within one result. The caller's id when references were supplied with one."},
+        "index": {"type": "integer"},
+        "label": {"type": ["string", "null"], "description": "Printed label: '12', 'Ada99', or a note number"},
+        "kind": {"enum": ["bibliography", "note", "supplied", "field"]},
+        "source": {"enum": ["detected", "supplied", "field_code"]},
+        "text": {"type": "string"},
+        "span": {"oneOf": [{"$ref": "#/$defs/span"}, {"type": "null"}]},
+        "csl": {
+          "type": "object",
+          "description": "CSL-JSON item. Fields parsed from the text are best effort; see parse_confidence.",
+          "required": ["id", "type"],
+          "properties": {
+            "id": {"type": "string"},
+            "type": {"type": "string"},
+            "author": {"type": "array", "items": {"type": "object"}},
+            "issued": {"type": "object"},
+            "title": {"type": "string"},
+            "container-title": {"type": "string"},
+            "volume": {"type": "string"},
+            "issue": {"type": "string"},
+            "page": {"type": "string"},
+            "DOI": {"type": "string"},
+            "URL": {"type": "string"},
+            "citation-label": {"type": "string"}
+          }
+        },
+        "parse_confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "cited_count": {"type": "integer", "minimum": 0}
+      }
+    },
+    "citation": {
+      "type": "object",
+      "required": ["id", "text", "span", "style", "confidence", "detector", "reference_ids", "links"],
+      "properties": {
+        "id": {"type": "string"},
+        "text": {"type": "string"},
+        "span": {"$ref": "#/$defs/span"},
+        "style": {"type": "string", "examples": ["numeric_bracket", "numeric_paren", "superscript", "footnote", "note", "author_year", "narrative", "alphanumeric", "mla_author_page"], "description": "Open set: new styles may be added in 1.x"},
+        "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "detector": {"type": "string", "description": "rules, model, or field:zotero / field:mendeley / field:endnote / field:word"},
+        "reference_ids": {"type": "array", "items": {"type": "string"}},
+        "links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["reference_id"],
+            "properties": {
+              "reference_id": {"type": "string"},
+              "confidence": {"type": ["number", "null"]},
+              "via": {"type": ["string", "null"], "description": "The key that matched, e.g. 'Smith et al. 2020', '12', 'ibid', 'field'"}
+            }
+          }
+        }
+      }
+    }
+  }
+}

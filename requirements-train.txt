@@ -1,0 +1,5 @@
+-r requirements.txt
+torch
+transformers>=4.44
+onnx>=1.16
+-r requirements-test.txt

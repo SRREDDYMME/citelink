@@ -1,0 +1,72 @@
+{
+  "documents": 234,
+  "citation_detection": {
+    "tp": 9981,
+    "fp": 3811,
+    "fn": 7581,
+    "precision": 0.7237,
+    "recall": 0.5683,
+    "f1": 0.6367
+  },
+  "reference_detection": {
+    "tp": 12313,
+    "fp": 176,
+    "fn": 4612,
+    "precision": 0.9859,
+    "recall": 0.7275,
+    "f1": 0.8372
+  },
+  "linking_end_to_end": {
+    "tp": 8290,
+    "fp": 5502,
+    "fn": 9272,
+    "precision": 0.6011,
+    "recall": 0.472,
+    "f1": 0.5288
+  },
+  "link_accuracy_on_matched": 0.8306,
+  "by_style": {
+    "author_year": {
+      "gold": 6326,
+      "detection_recall": 0.3656,
+      "link_recall": 0.2758
+    },
+    "footnote": {
+      "gold": 3423,
+      "detection_recall": 0.5559,
+      "link_recall": 0.5186
+    },
+    "narrative": {
+      "gold": 1235,
+      "detection_recall": 0.4858,
+      "link_recall": 0.3644
+    },
+    "note": {
+      "gold": 476,
+      "detection_recall": 0.9853,
+      "link_recall": 0.3761
+    },
+    "numeric_bracket": {
+      "gold": 3,
+      "detection_recall": 0.3333,
+      "link_recall": 0.0
+    },
+    "numeric_paren": {
+      "gold": 1872,
+      "detection_recall": 0.8392,
+      "link_recall": 0.7366
+    },
+    "other": {
+      "gold": 1,
+      "detection_recall": 0.0,
+      "link_recall": 0.0
+    },
+    "superscript": {
+      "gold": 4226,
+      "detection_recall": 0.7392,
+      "link_recall": 0.6536
+    }
+  },
+  "split": "test",
+  "system": "rules"
+}

@@ -1,0 +1,1604 @@
+[
+ {
+  "id": "PMC13814903",
+  "journal": "Nature Communications",
+  "file": "(JATS text)",
+  "format": "text",
+  "group": [
+   0.653,
+   0.78,
+   0.711
+  ],
+  "link": [
+   0.741,
+   0.952,
+   0.833
+  ],
+  "pred_cites": 49,
+  "gold_cites": 41,
+  "pred_refs": 60,
+  "gold_refs": 60,
+  "refs_mapped": 60,
+  "seconds": 0.05
+ },
+ {
+  "id": "PMC13814903",
+  "journal": "Nature Communications",
+  "file": "PMC13814903.docx",
+  "format": "docx",
+  "engine": "docx",
+  "superscripts": 41,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.829,
+   0.829,
+   0.829
+  ],
+  "link": [
+   0.851,
+   1.0,
+   0.92
+  ],
+  "pred_cites": 41,
+  "gold_cites": 41,
+  "pred_refs": 60,
+  "gold_refs": 60,
+  "refs_mapped": 60,
+  "seconds": 0.06
+ },
+ {
+  "id": "PMC13814903",
+  "journal": "Nature Communications",
+  "file": "PMC13814903.lo.doc",
+  "format": "doc",
+  "engine": "libreoffice+docx",
+  "superscripts": 41,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.829,
+   0.829,
+   0.829
+  ],
+  "link": [
+   0.851,
+   1.0,
+   0.92
+  ],
+  "pred_cites": 41,
+  "gold_cites": 41,
+  "pred_refs": 60,
+  "gold_refs": 60,
+  "refs_mapped": 60,
+  "seconds": 1.33
+ },
+ {
+  "id": "PMC13814903",
+  "journal": "Nature Communications",
+  "file": "PMC13814903.lo.odt",
+  "format": "odt",
+  "engine": "odt",
+  "superscripts": 41,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.829,
+   0.829,
+   0.829
+  ],
+  "link": [
+   0.851,
+   1.0,
+   0.92
+  ],
+  "pred_cites": 41,
+  "gold_cites": 41,
+  "pred_refs": 60,
+  "gold_refs": 60,
+  "refs_mapped": 60,
+  "seconds": 0.06
+ },
+ {
+  "id": "PMC13814903",
+  "journal": "Nature Communications",
+  "file": "PMC13814903.lo.rtf",
+  "format": "rtf",
+  "engine": "rtf",
+  "superscripts": 141,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.829,
+   0.829,
+   0.829
+  ],
+  "link": [
+   0.851,
+   1.0,
+   0.92
+  ],
+  "pred_cites": 41,
+  "gold_cites": 41,
+  "pred_refs": 60,
+  "gold_refs": 60,
+  "refs_mapped": 60,
+  "seconds": 0.09
+ },
+ {
+  "id": "PMC13814903",
+  "journal": "Nature Communications",
+  "file": "PMC13814903.lo.html",
+  "format": "html",
+  "engine": "html",
+  "superscripts": 41,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.829,
+   0.829,
+   0.829
+  ],
+  "link": [
+   0.851,
+   1.0,
+   0.92
+  ],
+  "pred_cites": 41,
+  "gold_cites": 41,
+  "pred_refs": 60,
+  "gold_refs": 60,
+  "refs_mapped": 60,
+  "seconds": 0.06
+ },
+ {
+  "id": "PMC13814903",
+  "journal": "Nature Communications",
+  "file": "PMC13814903.lo.docx",
+  "format": "docx",
+  "engine": "docx",
+  "superscripts": 41,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.829,
+   0.829,
+   0.829
+  ],
+  "link": [
+   0.851,
+   1.0,
+   0.92
+  ],
+  "pred_cites": 41,
+  "gold_cites": 41,
+  "pred_refs": 60,
+  "gold_refs": 60,
+  "refs_mapped": 60,
+  "seconds": 0.05
+ },
+ {
+  "id": "PMC13814107",
+  "journal": "Science Advances",
+  "file": "(JATS text)",
+  "format": "text",
+  "group": [
+   0.778,
+   0.778,
+   0.778
+  ],
+  "link": [
+   0.821,
+   1.0,
+   0.902
+  ],
+  "pred_cites": 36,
+  "gold_cites": 36,
+  "pred_refs": 54,
+  "gold_refs": 54,
+  "refs_mapped": 54,
+  "seconds": 0.04
+ },
+ {
+  "id": "PMC13814107",
+  "journal": "Science Advances",
+  "file": "PMC13814107.docx",
+  "format": "docx",
+  "engine": "docx",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.778,
+   0.778,
+   0.778
+  ],
+  "link": [
+   0.821,
+   1.0,
+   0.902
+  ],
+  "pred_cites": 36,
+  "gold_cites": 36,
+  "pred_refs": 54,
+  "gold_refs": 54,
+  "refs_mapped": 54,
+  "seconds": 0.05
+ },
+ {
+  "id": "PMC13814107",
+  "journal": "Science Advances",
+  "file": "PMC13814107.lo.doc",
+  "format": "doc",
+  "engine": "libreoffice+docx",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.778,
+   0.778,
+   0.778
+  ],
+  "link": [
+   0.821,
+   1.0,
+   0.902
+  ],
+  "pred_cites": 36,
+  "gold_cites": 36,
+  "pred_refs": 54,
+  "gold_refs": 54,
+  "refs_mapped": 54,
+  "seconds": 1.27
+ },
+ {
+  "id": "PMC13814107",
+  "journal": "Science Advances",
+  "file": "PMC13814107.lo.odt",
+  "format": "odt",
+  "engine": "odt",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.778,
+   0.778,
+   0.778
+  ],
+  "link": [
+   0.821,
+   1.0,
+   0.902
+  ],
+  "pred_cites": 36,
+  "gold_cites": 36,
+  "pred_refs": 54,
+  "gold_refs": 54,
+  "refs_mapped": 54,
+  "seconds": 0.04
+ },
+ {
+  "id": "PMC13814107",
+  "journal": "Science Advances",
+  "file": "PMC13814107.lo.rtf",
+  "format": "rtf",
+  "engine": "rtf",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.778,
+   0.778,
+   0.778
+  ],
+  "link": [
+   0.821,
+   1.0,
+   0.902
+  ],
+  "pred_cites": 36,
+  "gold_cites": 36,
+  "pred_refs": 54,
+  "gold_refs": 54,
+  "refs_mapped": 54,
+  "seconds": 0.06
+ },
+ {
+  "id": "PMC13814107",
+  "journal": "Science Advances",
+  "file": "PMC13814107.lo.html",
+  "format": "html",
+  "engine": "html",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.778,
+   0.778,
+   0.778
+  ],
+  "link": [
+   0.821,
+   1.0,
+   0.902
+  ],
+  "pred_cites": 36,
+  "gold_cites": 36,
+  "pred_refs": 54,
+  "gold_refs": 54,
+  "refs_mapped": 54,
+  "seconds": 0.04
+ },
+ {
+  "id": "PMC13814107",
+  "journal": "Science Advances",
+  "file": "PMC13814107.lo.docx",
+  "format": "docx",
+  "engine": "docx",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.778,
+   0.778,
+   0.778
+  ],
+  "link": [
+   0.821,
+   1.0,
+   0.902
+  ],
+  "pred_cites": 36,
+  "gold_cites": 36,
+  "pred_refs": 54,
+  "gold_refs": 54,
+  "refs_mapped": 54,
+  "seconds": 0.04
+ },
+ {
+  "id": "PMC13815347",
+  "journal": "Ecology and Evolution",
+  "file": "(JATS text)",
+  "format": "text",
+  "group": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "link": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "pred_cites": 37,
+  "gold_cites": 37,
+  "pred_refs": 53,
+  "gold_refs": 53,
+  "refs_mapped": 53,
+  "seconds": 0.06
+ },
+ {
+  "id": "PMC13815347",
+  "journal": "Ecology and Evolution",
+  "file": "PMC13815347.docx",
+  "format": "docx",
+  "engine": "docx",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "link": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "pred_cites": 37,
+  "gold_cites": 37,
+  "pred_refs": 53,
+  "gold_refs": 53,
+  "refs_mapped": 53,
+  "seconds": 0.06
+ },
+ {
+  "id": "PMC13815347",
+  "journal": "Ecology and Evolution",
+  "file": "PMC13815347.lo.doc",
+  "format": "doc",
+  "engine": "libreoffice+docx",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "link": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "pred_cites": 37,
+  "gold_cites": 37,
+  "pred_refs": 53,
+  "gold_refs": 53,
+  "refs_mapped": 53,
+  "seconds": 1.34
+ },
+ {
+  "id": "PMC13815347",
+  "journal": "Ecology and Evolution",
+  "file": "PMC13815347.lo.odt",
+  "format": "odt",
+  "engine": "odt",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "link": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "pred_cites": 37,
+  "gold_cites": 37,
+  "pred_refs": 53,
+  "gold_refs": 53,
+  "refs_mapped": 53,
+  "seconds": 0.08
+ },
+ {
+  "id": "PMC13815347",
+  "journal": "Ecology and Evolution",
+  "file": "PMC13815347.lo.rtf",
+  "format": "rtf",
+  "engine": "rtf",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "link": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "pred_cites": 37,
+  "gold_cites": 37,
+  "pred_refs": 53,
+  "gold_refs": 53,
+  "refs_mapped": 53,
+  "seconds": 0.09
+ },
+ {
+  "id": "PMC13815347",
+  "journal": "Ecology and Evolution",
+  "file": "PMC13815347.lo.html",
+  "format": "html",
+  "engine": "html",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "link": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "pred_cites": 37,
+  "gold_cites": 37,
+  "pred_refs": 53,
+  "gold_refs": 53,
+  "refs_mapped": 53,
+  "seconds": 0.06
+ },
+ {
+  "id": "PMC13815347",
+  "journal": "Ecology and Evolution",
+  "file": "PMC13815347.lo.docx",
+  "format": "docx",
+  "engine": "docx",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "link": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "pred_cites": 37,
+  "gold_cites": 37,
+  "pred_refs": 53,
+  "gold_refs": 53,
+  "refs_mapped": 53,
+  "seconds": 0.06
+ },
+ {
+  "id": "PMC13759185",
+  "journal": "eLife",
+  "file": "(JATS text)",
+  "format": "text",
+  "group": [
+   0.988,
+   0.953,
+   0.97
+  ],
+  "link": [
+   1.0,
+   0.962,
+   0.981
+  ],
+  "pred_cites": 82,
+  "gold_cites": 85,
+  "pred_refs": 81,
+  "gold_refs": 85,
+  "refs_mapped": 81,
+  "seconds": 0.12
+ },
+ {
+  "id": "PMC13759185",
+  "journal": "eLife",
+  "file": "PMC13759185.docx",
+  "format": "docx",
+  "engine": "docx",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.988,
+   0.953,
+   0.97
+  ],
+  "link": [
+   1.0,
+   0.962,
+   0.981
+  ],
+  "pred_cites": 82,
+  "gold_cites": 85,
+  "pred_refs": 81,
+  "gold_refs": 85,
+  "refs_mapped": 81,
+  "seconds": 0.11
+ },
+ {
+  "id": "PMC13759185",
+  "journal": "eLife",
+  "file": "PMC13759185.lo.doc",
+  "format": "doc",
+  "engine": "libreoffice+docx",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.988,
+   0.953,
+   0.97
+  ],
+  "link": [
+   1.0,
+   0.962,
+   0.981
+  ],
+  "pred_cites": 82,
+  "gold_cites": 85,
+  "pred_refs": 81,
+  "gold_refs": 85,
+  "refs_mapped": 81,
+  "seconds": 1.42
+ },
+ {
+  "id": "PMC13759185",
+  "journal": "eLife",
+  "file": "PMC13759185.lo.odt",
+  "format": "odt",
+  "engine": "odt",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.988,
+   0.953,
+   0.97
+  ],
+  "link": [
+   1.0,
+   0.962,
+   0.981
+  ],
+  "pred_cites": 82,
+  "gold_cites": 85,
+  "pred_refs": 81,
+  "gold_refs": 85,
+  "refs_mapped": 81,
+  "seconds": 0.11
+ },
+ {
+  "id": "PMC13759185",
+  "journal": "eLife",
+  "file": "PMC13759185.lo.rtf",
+  "format": "rtf",
+  "engine": "rtf",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.988,
+   0.953,
+   0.97
+  ],
+  "link": [
+   1.0,
+   0.962,
+   0.981
+  ],
+  "pred_cites": 82,
+  "gold_cites": 85,
+  "pred_refs": 81,
+  "gold_refs": 85,
+  "refs_mapped": 81,
+  "seconds": 0.16
+ },
+ {
+  "id": "PMC13759185",
+  "journal": "eLife",
+  "file": "PMC13759185.lo.html",
+  "format": "html",
+  "engine": "html",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.988,
+   0.953,
+   0.97
+  ],
+  "link": [
+   1.0,
+   0.962,
+   0.981
+  ],
+  "pred_cites": 82,
+  "gold_cites": 85,
+  "pred_refs": 81,
+  "gold_refs": 85,
+  "refs_mapped": 81,
+  "seconds": 0.12
+ },
+ {
+  "id": "PMC13759185",
+  "journal": "eLife",
+  "file": "PMC13759185.lo.docx",
+  "format": "docx",
+  "engine": "docx",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.988,
+   0.953,
+   0.97
+  ],
+  "link": [
+   1.0,
+   0.962,
+   0.981
+  ],
+  "pred_cites": 82,
+  "gold_cites": 85,
+  "pred_refs": 81,
+  "gold_refs": 85,
+  "refs_mapped": 81,
+  "seconds": 0.12
+ },
+ {
+  "id": "PMC12902697",
+  "journal": "Medical History",
+  "file": "(JATS text)",
+  "format": "text",
+  "group": [
+   0.681,
+   0.81,
+   0.74
+  ],
+  "link": [
+   0.681,
+   0.81,
+   0.74
+  ],
+  "pred_cites": 119,
+  "gold_cites": 100,
+  "pred_refs": 88,
+  "gold_refs": 88,
+  "refs_mapped": 88,
+  "seconds": 0.05
+ },
+ {
+  "id": "PMC12902697",
+  "journal": "Medical History",
+  "file": "PMC12902697.docx",
+  "format": "docx",
+  "engine": "docx",
+  "superscripts": 88,
+  "footnotes": 88,
+  "fields": 0,
+  "group": [
+   0.683,
+   0.82,
+   0.745
+  ],
+  "link": [
+   0.683,
+   0.82,
+   0.745
+  ],
+  "pred_cites": 120,
+  "gold_cites": 100,
+  "pred_refs": 88,
+  "gold_refs": 88,
+  "refs_mapped": 88,
+  "seconds": 0.05
+ },
+ {
+  "id": "PMC12902697",
+  "journal": "Medical History",
+  "file": "PMC12902697.lo.doc",
+  "format": "doc",
+  "engine": "libreoffice+docx",
+  "superscripts": 88,
+  "footnotes": 88,
+  "fields": 0,
+  "group": [
+   0.683,
+   0.82,
+   0.745
+  ],
+  "link": [
+   0.683,
+   0.82,
+   0.745
+  ],
+  "pred_cites": 120,
+  "gold_cites": 100,
+  "pred_refs": 88,
+  "gold_refs": 88,
+  "refs_mapped": 88,
+  "seconds": 1.22
+ },
+ {
+  "id": "PMC12902697",
+  "journal": "Medical History",
+  "file": "PMC12902697.lo.odt",
+  "format": "odt",
+  "engine": "odt",
+  "superscripts": 88,
+  "footnotes": 88,
+  "fields": 0,
+  "group": [
+   0.683,
+   0.82,
+   0.745
+  ],
+  "link": [
+   0.683,
+   0.82,
+   0.745
+  ],
+  "pred_cites": 120,
+  "gold_cites": 100,
+  "pred_refs": 88,
+  "gold_refs": 88,
+  "refs_mapped": 88,
+  "seconds": 0.05
+ },
+ {
+  "id": "PMC12902697",
+  "journal": "Medical History",
+  "file": "PMC12902697.lo.rtf",
+  "format": "rtf",
+  "engine": "rtf",
+  "superscripts": 88,
+  "footnotes": 88,
+  "fields": 0,
+  "group": [
+   0.683,
+   0.82,
+   0.745
+  ],
+  "link": [
+   0.683,
+   0.82,
+   0.745
+  ],
+  "pred_cites": 120,
+  "gold_cites": 100,
+  "pred_refs": 88,
+  "gold_refs": 88,
+  "refs_mapped": 88,
+  "seconds": 0.07
+ },
+ {
+  "id": "PMC12902697",
+  "journal": "Medical History",
+  "file": "PMC12902697.lo.html",
+  "format": "html",
+  "engine": "html",
+  "superscripts": 88,
+  "footnotes": 88,
+  "fields": 0,
+  "group": [
+   0.683,
+   0.82,
+   0.745
+  ],
+  "link": [
+   0.683,
+   0.82,
+   0.745
+  ],
+  "pred_cites": 120,
+  "gold_cites": 100,
+  "pred_refs": 88,
+  "gold_refs": 88,
+  "refs_mapped": 88,
+  "seconds": 0.06
+ },
+ {
+  "id": "PMC12902697",
+  "journal": "Medical History",
+  "file": "PMC12902697.lo.docx",
+  "format": "docx",
+  "engine": "docx",
+  "superscripts": 88,
+  "footnotes": 88,
+  "fields": 0,
+  "group": [
+   0.683,
+   0.82,
+   0.745
+  ],
+  "link": [
+   0.683,
+   0.82,
+   0.745
+  ],
+  "pred_cites": 120,
+  "gold_cites": 100,
+  "pred_refs": 88,
+  "gold_refs": 88,
+  "refs_mapped": 88,
+  "seconds": 0.05
+ },
+ {
+  "id": "PMC11872994",
+  "journal": "European Journal for Philosophy of Science",
+  "file": "(JATS text)",
+  "format": "text",
+  "group": [
+   0.553,
+   0.5,
+   0.525
+  ],
+  "link": [
+   0.821,
+   0.708,
+   0.76
+  ],
+  "pred_cites": 38,
+  "gold_cites": 42,
+  "pred_refs": 24,
+  "gold_refs": 33,
+  "refs_mapped": 24,
+  "seconds": 0.04
+ },
+ {
+  "id": "PMC11872994",
+  "journal": "European Journal for Philosophy of Science",
+  "file": "PMC11872994.docx",
+  "format": "docx",
+  "engine": "docx",
+  "superscripts": 8,
+  "footnotes": 8,
+  "fields": 0,
+  "group": [
+   0.692,
+   0.429,
+   0.529
+  ],
+  "link": [
+   1.0,
+   0.631,
+   0.774
+  ],
+  "pred_cites": 26,
+  "gold_cites": 42,
+  "pred_refs": 24,
+  "gold_refs": 33,
+  "refs_mapped": 24,
+  "seconds": 0.04
+ },
+ {
+  "id": "PMC11872994",
+  "journal": "European Journal for Philosophy of Science",
+  "file": "PMC11872994.lo.doc",
+  "format": "doc",
+  "engine": "libreoffice+docx",
+  "superscripts": 8,
+  "footnotes": 8,
+  "fields": 0,
+  "group": [
+   0.692,
+   0.429,
+   0.529
+  ],
+  "link": [
+   1.0,
+   0.631,
+   0.774
+  ],
+  "pred_cites": 26,
+  "gold_cites": 42,
+  "pred_refs": 24,
+  "gold_refs": 33,
+  "refs_mapped": 24,
+  "seconds": 1.2
+ },
+ {
+  "id": "PMC11872994",
+  "journal": "European Journal for Philosophy of Science",
+  "file": "PMC11872994.lo.odt",
+  "format": "odt",
+  "engine": "odt",
+  "superscripts": 8,
+  "footnotes": 8,
+  "fields": 0,
+  "group": [
+   0.692,
+   0.429,
+   0.529
+  ],
+  "link": [
+   1.0,
+   0.631,
+   0.774
+  ],
+  "pred_cites": 26,
+  "gold_cites": 42,
+  "pred_refs": 24,
+  "gold_refs": 33,
+  "refs_mapped": 24,
+  "seconds": 0.04
+ },
+ {
+  "id": "PMC11872994",
+  "journal": "European Journal for Philosophy of Science",
+  "file": "PMC11872994.lo.rtf",
+  "format": "rtf",
+  "engine": "rtf",
+  "superscripts": 8,
+  "footnotes": 8,
+  "fields": 0,
+  "group": [
+   0.692,
+   0.429,
+   0.529
+  ],
+  "link": [
+   1.0,
+   0.631,
+   0.774
+  ],
+  "pred_cites": 26,
+  "gold_cites": 42,
+  "pred_refs": 24,
+  "gold_refs": 33,
+  "refs_mapped": 24,
+  "seconds": 0.06
+ },
+ {
+  "id": "PMC11872994",
+  "journal": "European Journal for Philosophy of Science",
+  "file": "PMC11872994.lo.html",
+  "format": "html",
+  "engine": "html",
+  "superscripts": 8,
+  "footnotes": 8,
+  "fields": 0,
+  "group": [
+   0.692,
+   0.429,
+   0.529
+  ],
+  "link": [
+   1.0,
+   0.631,
+   0.774
+  ],
+  "pred_cites": 26,
+  "gold_cites": 42,
+  "pred_refs": 24,
+  "gold_refs": 33,
+  "refs_mapped": 24,
+  "seconds": 0.04
+ },
+ {
+  "id": "PMC11872994",
+  "journal": "European Journal for Philosophy of Science",
+  "file": "PMC11872994.lo.docx",
+  "format": "docx",
+  "engine": "docx",
+  "superscripts": 8,
+  "footnotes": 8,
+  "fields": 0,
+  "group": [
+   0.692,
+   0.429,
+   0.529
+  ],
+  "link": [
+   1.0,
+   0.631,
+   0.774
+  ],
+  "pred_cites": 26,
+  "gold_cites": 42,
+  "pred_refs": 24,
+  "gold_refs": 33,
+  "refs_mapped": 24,
+  "seconds": 0.04
+ },
+ {
+  "id": "PMC13717476",
+  "journal": "PhytoKeys",
+  "file": "(JATS text)",
+  "format": "text",
+  "group": [
+   0.894,
+   0.933,
+   0.913
+  ],
+  "link": [
+   0.973,
+   0.959,
+   0.966
+  ],
+  "pred_cites": 47,
+  "gold_cites": 45,
+  "pred_refs": 41,
+  "gold_refs": 42,
+  "refs_mapped": 41,
+  "seconds": 0.04
+ },
+ {
+  "id": "PMC13717476",
+  "journal": "PhytoKeys",
+  "file": "PMC13717476.docx",
+  "format": "docx",
+  "engine": "docx",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.894,
+   0.933,
+   0.913
+  ],
+  "link": [
+   0.973,
+   0.959,
+   0.966
+  ],
+  "pred_cites": 47,
+  "gold_cites": 45,
+  "pred_refs": 41,
+  "gold_refs": 42,
+  "refs_mapped": 41,
+  "seconds": 0.04
+ },
+ {
+  "id": "PMC13717476",
+  "journal": "PhytoKeys",
+  "file": "PMC13717476.lo.doc",
+  "format": "doc",
+  "engine": "libreoffice+docx",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.894,
+   0.933,
+   0.913
+  ],
+  "link": [
+   0.973,
+   0.959,
+   0.966
+  ],
+  "pred_cites": 47,
+  "gold_cites": 45,
+  "pred_refs": 41,
+  "gold_refs": 42,
+  "refs_mapped": 41,
+  "seconds": 1.23
+ },
+ {
+  "id": "PMC13717476",
+  "journal": "PhytoKeys",
+  "file": "PMC13717476.lo.odt",
+  "format": "odt",
+  "engine": "odt",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.894,
+   0.933,
+   0.913
+  ],
+  "link": [
+   0.973,
+   0.959,
+   0.966
+  ],
+  "pred_cites": 47,
+  "gold_cites": 45,
+  "pred_refs": 41,
+  "gold_refs": 42,
+  "refs_mapped": 41,
+  "seconds": 0.04
+ },
+ {
+  "id": "PMC13717476",
+  "journal": "PhytoKeys",
+  "file": "PMC13717476.lo.rtf",
+  "format": "rtf",
+  "engine": "rtf",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.894,
+   0.933,
+   0.913
+  ],
+  "link": [
+   0.973,
+   0.959,
+   0.966
+  ],
+  "pred_cites": 47,
+  "gold_cites": 45,
+  "pred_refs": 41,
+  "gold_refs": 42,
+  "refs_mapped": 41,
+  "seconds": 0.09
+ },
+ {
+  "id": "PMC13717476",
+  "journal": "PhytoKeys",
+  "file": "PMC13717476.lo.html",
+  "format": "html",
+  "engine": "html",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.894,
+   0.933,
+   0.913
+  ],
+  "link": [
+   0.973,
+   0.959,
+   0.966
+  ],
+  "pred_cites": 47,
+  "gold_cites": 45,
+  "pred_refs": 41,
+  "gold_refs": 42,
+  "refs_mapped": 41,
+  "seconds": 0.05
+ },
+ {
+  "id": "PMC13717476",
+  "journal": "PhytoKeys",
+  "file": "PMC13717476.lo.docx",
+  "format": "docx",
+  "engine": "docx",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.894,
+   0.933,
+   0.913
+  ],
+  "link": [
+   0.973,
+   0.959,
+   0.966
+  ],
+  "pred_cites": 47,
+  "gold_cites": 45,
+  "pred_refs": 41,
+  "gold_refs": 42,
+  "refs_mapped": 41,
+  "seconds": 0.05
+ },
+ {
+  "id": "PMC13815347",
+  "journal": "Ecology and Evolution",
+  "file": "(JATS text)",
+  "format": "text",
+  "group": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "link": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "pred_cites": 37,
+  "gold_cites": 37,
+  "pred_refs": 53,
+  "gold_refs": 53,
+  "refs_mapped": 53,
+  "seconds": 0.06
+ },
+ {
+  "id": "PMC13815347",
+  "journal": "Ecology and Evolution",
+  "file": "PMC13815347.zotero.docx",
+  "format": "docx",
+  "engine": "docx",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 19,
+  "group": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "link": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "pred_cites": 37,
+  "gold_cites": 37,
+  "pred_refs": 53,
+  "gold_refs": 53,
+  "refs_mapped": 53,
+  "seconds": 0.06
+ },
+ {
+  "id": "PMC13815347",
+  "journal": "Ecology and Evolution",
+  "file": "PMC13815347.zotero.lo.doc",
+  "format": "doc",
+  "engine": "libreoffice+docx",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   1.0,
+   0.486,
+   0.655
+  ],
+  "link": [
+   1.0,
+   0.507,
+   0.673
+  ],
+  "pred_cites": 18,
+  "gold_cites": 37,
+  "pred_refs": 53,
+  "gold_refs": 53,
+  "refs_mapped": 53,
+  "seconds": 1.34
+ },
+ {
+  "id": "PMC13815347",
+  "journal": "Ecology and Evolution",
+  "file": "PMC13815347.zotero.lo.odt",
+  "format": "odt",
+  "engine": "odt",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "link": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "pred_cites": 37,
+  "gold_cites": 37,
+  "pred_refs": 53,
+  "gold_refs": 53,
+  "refs_mapped": 53,
+  "seconds": 0.06
+ },
+ {
+  "id": "PMC13815347",
+  "journal": "Ecology and Evolution",
+  "file": "PMC13815347.zotero.lo.rtf",
+  "format": "rtf",
+  "engine": "rtf",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 19,
+  "group": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "link": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "pred_cites": 37,
+  "gold_cites": 37,
+  "pred_refs": 53,
+  "gold_refs": 53,
+  "refs_mapped": 53,
+  "seconds": 0.09
+ },
+ {
+  "id": "PMC13815347",
+  "journal": "Ecology and Evolution",
+  "file": "PMC13815347.zotero.lo.html",
+  "format": "html",
+  "engine": "html",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "link": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "pred_cites": 37,
+  "gold_cites": 37,
+  "pred_refs": 53,
+  "gold_refs": 53,
+  "refs_mapped": 53,
+  "seconds": 0.06
+ },
+ {
+  "id": "PMC13815347",
+  "journal": "Ecology and Evolution",
+  "file": "PMC13815347.zotero.lo.docx",
+  "format": "docx",
+  "engine": "docx",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 19,
+  "group": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "link": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "pred_cites": 37,
+  "gold_cites": 37,
+  "pred_refs": 53,
+  "gold_refs": 53,
+  "refs_mapped": 53,
+  "seconds": 0.06
+ },
+ {
+  "id": "PMC13759185",
+  "journal": "eLife",
+  "file": "(JATS text)",
+  "format": "text",
+  "group": [
+   0.988,
+   0.953,
+   0.97
+  ],
+  "link": [
+   1.0,
+   0.962,
+   0.981
+  ],
+  "pred_cites": 82,
+  "gold_cites": 85,
+  "pred_refs": 81,
+  "gold_refs": 85,
+  "refs_mapped": 81,
+  "seconds": 0.11
+ },
+ {
+  "id": "PMC13759185",
+  "journal": "eLife",
+  "file": "PMC13759185.zotero.docx",
+  "format": "docx",
+  "engine": "docx",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 43,
+  "group": [
+   1.0,
+   0.988,
+   0.994
+  ],
+  "link": [
+   1.0,
+   0.992,
+   0.996
+  ],
+  "pred_cites": 84,
+  "gold_cites": 85,
+  "pred_refs": 85,
+  "gold_refs": 85,
+  "refs_mapped": 85,
+  "seconds": 0.12
+ },
+ {
+  "id": "PMC13759185",
+  "journal": "eLife",
+  "file": "PMC13759185.zotero.lo.doc",
+  "format": "doc",
+  "engine": "libreoffice+docx",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   1.0,
+   0.482,
+   0.651
+  ],
+  "link": [
+   1.0,
+   0.409,
+   0.581
+  ],
+  "pred_cites": 41,
+  "gold_cites": 85,
+  "pred_refs": 81,
+  "gold_refs": 85,
+  "refs_mapped": 81,
+  "seconds": 1.34
+ },
+ {
+  "id": "PMC13759185",
+  "journal": "eLife",
+  "file": "PMC13759185.zotero.lo.odt",
+  "format": "odt",
+  "engine": "odt",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.988,
+   0.953,
+   0.97
+  ],
+  "link": [
+   1.0,
+   0.962,
+   0.981
+  ],
+  "pred_cites": 82,
+  "gold_cites": 85,
+  "pred_refs": 81,
+  "gold_refs": 85,
+  "refs_mapped": 81,
+  "seconds": 0.11
+ },
+ {
+  "id": "PMC13759185",
+  "journal": "eLife",
+  "file": "PMC13759185.zotero.lo.rtf",
+  "format": "rtf",
+  "engine": "rtf",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 43,
+  "group": [
+   1.0,
+   0.988,
+   0.994
+  ],
+  "link": [
+   1.0,
+   0.992,
+   0.996
+  ],
+  "pred_cites": 84,
+  "gold_cites": 85,
+  "pred_refs": 85,
+  "gold_refs": 85,
+  "refs_mapped": 85,
+  "seconds": 0.18
+ },
+ {
+  "id": "PMC13759185",
+  "journal": "eLife",
+  "file": "PMC13759185.zotero.lo.html",
+  "format": "html",
+  "engine": "html",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 0,
+  "group": [
+   0.988,
+   0.953,
+   0.97
+  ],
+  "link": [
+   1.0,
+   0.962,
+   0.981
+  ],
+  "pred_cites": 82,
+  "gold_cites": 85,
+  "pred_refs": 81,
+  "gold_refs": 85,
+  "refs_mapped": 81,
+  "seconds": 0.11
+ },
+ {
+  "id": "PMC13759185",
+  "journal": "eLife",
+  "file": "PMC13759185.zotero.lo.docx",
+  "format": "docx",
+  "engine": "docx",
+  "superscripts": 0,
+  "footnotes": 0,
+  "fields": 43,
+  "group": [
+   1.0,
+   0.988,
+   0.994
+  ],
+  "link": [
+   1.0,
+   0.992,
+   0.996
+  ],
+  "pred_cites": 84,
+  "gold_cites": 85,
+  "pred_refs": 85,
+  "gold_refs": 85,
+  "refs_mapped": 85,
+  "seconds": 0.15
+ }
+]

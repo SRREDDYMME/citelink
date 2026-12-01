@@ -1,0 +1,296 @@
+[
+ {
+  "group": [
+   0.833,
+   0.65,
+   0.73
+  ],
+  "link": [
+   0.896,
+   0.836,
+   0.865
+  ],
+  "pred_cites": 78,
+  "gold_cites": 100,
+  "pred_refs": 98,
+  "gold_refs": 98,
+  "refs_mapped": 98,
+  "pmcid": "PMC13805912",
+  "journal": "PLOS One",
+  "style": "numeric brackets",
+  "seconds": 0.48
+ },
+ {
+  "group": [
+   0.814,
+   0.745,
+   0.778
+  ],
+  "link": [
+   0.866,
+   0.829,
+   0.847
+  ],
+  "pred_cites": 43,
+  "gold_cites": 47,
+  "pred_refs": 53,
+  "gold_refs": 52,
+  "refs_mapped": 52,
+  "pmcid": "PMC11167005",
+  "journal": "Scientific Reports",
+  "style": "superscript",
+  "seconds": 1.06
+ },
+ {
+  "group": [
+   0.854,
+   0.507,
+   0.636
+  ],
+  "link": [
+   0.906,
+   0.505,
+   0.649
+  ],
+  "pred_cites": 41,
+  "gold_cites": 69,
+  "pred_refs": 43,
+  "gold_refs": 75,
+  "refs_mapped": 42,
+  "pmcid": "PMC13814907",
+  "journal": "Nature Communications",
+  "style": "superscript",
+  "seconds": 1.87
+ },
+ {
+  "group": [
+   0.462,
+   0.778,
+   0.58
+  ],
+  "link": [
+   0.577,
+   1.0,
+   0.731
+  ],
+  "pred_cites": 106,
+  "gold_cites": 63,
+  "pred_refs": 87,
+  "gold_refs": 86,
+  "refs_mapped": 86,
+  "pmcid": "PMC13815798",
+  "journal": "Cell reports",
+  "style": "superscript",
+  "seconds": 0.4
+ },
+ {
+  "group": [
+   0.971,
+   0.971,
+   0.971
+  ],
+  "link": [
+   0.979,
+   1.0,
+   0.989
+  ],
+  "pred_cites": 34,
+  "gold_cites": 34,
+  "pred_refs": 42,
+  "gold_refs": 42,
+  "refs_mapped": 42,
+  "pmcid": "PMC13813403",
+  "journal": "BMC Biology",
+  "style": "numeric brackets",
+  "seconds": 0.64
+ },
+ {
+  "group": [
+   0.1,
+   0.019,
+   0.032
+  ],
+  "link": [
+   0.364,
+   0.046,
+   0.082
+  ],
+  "pred_cites": 10,
+  "gold_cites": 52,
+  "pred_refs": 5,
+  "gold_refs": 71,
+  "refs_mapped": 5,
+  "pmcid": "PMC13814126",
+  "journal": "Science Advances",
+  "style": "parenthetical numeric",
+  "seconds": 0.94
+ },
+ {
+  "group": [
+   0.792,
+   0.844,
+   0.817
+  ],
+  "link": [
+   0.918,
+   0.911,
+   0.915
+  ],
+  "pred_cites": 144,
+  "gold_cites": 135,
+  "pred_refs": 169,
+  "gold_refs": 171,
+  "refs_mapped": 165,
+  "pmcid": "PMC13813048",
+  "journal": "Frontiers in Psychology",
+  "style": "author-year",
+  "seconds": 1.44
+ },
+ {
+  "group": [
+   0.972,
+   0.972,
+   0.972
+  ],
+  "link": [
+   0.981,
+   0.981,
+   0.981
+  ],
+  "pred_cites": 71,
+  "gold_cites": 71,
+  "pred_refs": 73,
+  "gold_refs": 74,
+  "refs_mapped": 72,
+  "pmcid": "PMC13814386",
+  "journal": "eLife",
+  "style": "author-year",
+  "seconds": 0.37
+ },
+ {
+  "group": [
+   0.938,
+   0.769,
+   0.845
+  ],
+  "link": [
+   1.0,
+   0.857,
+   0.923
+  ],
+  "pred_cites": 32,
+  "gold_cites": 39,
+  "pred_refs": 39,
+  "gold_refs": 41,
+  "refs_mapped": 39,
+  "pmcid": "PMC13815915",
+  "journal": "Ecology and Evolution",
+  "style": "narrative",
+  "seconds": 0.62
+ },
+ {
+  "group": [
+   0.978,
+   0.882,
+   0.928
+  ],
+  "link": [
+   1.0,
+   0.934,
+   0.966
+  ],
+  "pred_cites": 46,
+  "gold_cites": 51,
+  "pred_refs": 32,
+  "gold_refs": 32,
+  "refs_mapped": 32,
+  "pmcid": "PMC13752613",
+  "journal": "Journal of Advanced Nursing",
+  "style": "APA narrative",
+  "seconds": 0.98
+ },
+ {
+  "group": [
+   0.884,
+   0.864,
+   0.874
+  ],
+  "link": [
+   1.0,
+   0.941,
+   0.969
+  ],
+  "pred_cites": 43,
+  "gold_cites": 44,
+  "pred_refs": 54,
+  "gold_refs": 56,
+  "refs_mapped": 54,
+  "pmcid": "PMC13816097",
+  "journal": "PeerJ",
+  "style": "author-year",
+  "seconds": 0.45
+ },
+ {
+  "group": [
+   0.877,
+   0.826,
+   0.851
+  ],
+  "link": [
+   0.947,
+   0.915,
+   0.931
+  ],
+  "pred_cites": 65,
+  "gold_cites": 69,
+  "pred_refs": 73,
+  "gold_refs": 77,
+  "refs_mapped": 73,
+  "pmcid": "PMC13809971",
+  "journal": "PhytoKeys",
+  "style": "author-year",
+  "seconds": 0.89
+ },
+ {
+  "group": [
+   0.857,
+   0.743,
+   0.796
+  ],
+  "link": [
+   0.931,
+   0.792,
+   0.856
+  ],
+  "pred_cites": 91,
+  "gold_cites": 105,
+  "pred_refs": 60,
+  "gold_refs": 68,
+  "refs_mapped": 60,
+  "pmcid": "PMC13815058",
+  "journal": "European Journal for Philosophy of Science",
+  "style": "narrative / ibid",
+  "seconds": 0.61
+ },
+ {
+  "group": [
+   0.878,
+   0.831,
+   0.854
+  ],
+  "link": [
+   0.878,
+   0.831,
+   0.854
+  ],
+  "pred_cites": 123,
+  "gold_cites": 130,
+  "pred_refs": 118,
+  "gold_refs": 129,
+  "refs_mapped": 117,
+  "pmcid": "PMC13735515",
+  "journal": "Medical History",
+  "style": "Chicago notes",
+  "seconds": 0.57
+ }
+]

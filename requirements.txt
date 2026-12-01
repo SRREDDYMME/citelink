@@ -1,0 +1,10 @@
+# Runtime only. Inference does not import torch or transformers, and it
+# does not download anything. Tokenization is the bundled WordPiece vocab.
+# Every runtime dependency is under a permissive licence (see LICENSES.md).
+# Tested pins; any numpy>=1.24 / onnxruntime>=1.17 works.
+numpy==2.1.3
+onnxruntime==1.32.0
+# PDF engines: PDFium via pypdfium2 (Apache-2.0 / BSD-3-Clause) is the default;
+# pypdf (BSD-3-Clause) is the pure-Python fallback.
+pypdfium2==5.15.2
+pypdf>=4.0

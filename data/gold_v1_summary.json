@@ -1,0 +1,143 @@
+{
+  "files": 733,
+  "kept": 712,
+  "skipped_or_failed": 21,
+  "splits": {
+    "case": 15,
+    "test": 234,
+    "train": 240,
+    "val": 223
+  },
+  "styles": {
+    "superscript": 9178,
+    "author_year": 16861,
+    "narrative": 3771,
+    "footnote": 4092,
+    "numeric_paren": 2982,
+    "note": 538,
+    "numeric_bracket": 11624,
+    "other": 5
+  },
+  "journals": [
+    [
+      "PLOS One",
+      66
+    ],
+    [
+      "Nature Communications",
+      59
+    ],
+    [
+      "Scientific Reports",
+      50
+    ],
+    [
+      "Frontiers in Psychology",
+      45
+    ],
+    [
+      "eLife",
+      41
+    ],
+    [
+      "Journal of Advanced Nursing",
+      35
+    ],
+    [
+      "BMC Biology",
+      35
+    ],
+    [
+      "PeerJ",
+      35
+    ],
+    [
+      "Science Advances",
+      34
+    ],
+    [
+      "Ecology and Evolution",
+      33
+    ],
+    [
+      "Cell reports",
+      30
+    ],
+    [
+      "Medical History",
+      29
+    ],
+    [
+      "Frontiers in Neuroscience",
+      28
+    ],
+    [
+      "PhytoKeys",
+      25
+    ],
+    [
+      "PLOS Computational Biology",
+      25
+    ],
+    [
+      "IEEE access : practical innovations, open solutions",
+      23
+    ],
+    [
+      "Nucleic Acids Research",
+      21
+    ],
+    [
+      "European Journal for Philosophy of Science",
+      20
+    ],
+    [
+      "GigaScience",
+      20
+    ],
+    [
+      "mBio",
+      20
+    ],
+    [
+      "Cell Reports",
+      4
+    ],
+    [
+      "MycoKeys",
+      3
+    ],
+    [
+      "Ieee Access",
+      2
+    ],
+    [
+      "IMA Fungus",
+      2
+    ],
+    [
+      "Frontiers in Sociology",
+      2
+    ],
+    [
+      "The Journal of Value Inquiry",
+      2
+    ],
+    [
+      "The Linacre Quarterly",
+      1
+    ],
+    [
+      "Mathematische Annalen",
+      1
+    ],
+    [
+      "The International Migration Review",
+      1
+    ],
+    [
+      "Environmental Monitoring and Assessment",
+      1
+    ]
+  ]
+}

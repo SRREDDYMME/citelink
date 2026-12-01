@@ -1,0 +1,36 @@
+CiteLink
+Copyright (C) 2026 Phase Innovation Tecnologies Pvt Ltd
+
+This product is dual-licensed under the GNU Affero General Public License
+v3.0 or later, or a commercial licence from Phase Innovation Tecnologies
+Pvt Ltd. See LICENSE, COMMERCIAL-LICENSE.md and LICENSES.md.
+
+------------------------------------------------------------------------------
+Apache-2.0 attribution for the BERT base model
+
+This product includes a fine-tuned, quantized derivative of:
+
+  BERT: Pre-training of Deep Bidirectional Transformers for Language
+  Understanding
+  https://github.com/google-research/bert
+  https://huggingface.co/google/bert_uncased_L-4_H-256_A-4
+
+  Copyright 2018 The Google AI Language Team Authors
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  A copy of the Apache License 2.0 is in licenses/Apache-2.0.txt.
+
+The files in models/citelink-int8/ (including model.onnx, vocab.txt, and
+the tokenizer files) are a fine-tuned int8 ONNX derivative of those
+Apache-2.0 base weights. Only the model weights and tokenizer vocabulary
+are distributed in this repository. The PubMed Central Open Access article
+texts used for fine-tuning are not included.
+
+------------------------------------------------------------------------------
+Third-party runtime dependencies and the licences of libraries bundled
+inside their wheels are listed in LICENSES.md.
