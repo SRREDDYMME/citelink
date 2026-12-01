@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-Commercial
-# Copyright (C) 2026 Phase Innovation Tecnologies Pvt Ltd
+# Copyright (C) 2026 Phase Innovation Technologies Pvt Ltd
 
 """Error analysis on a split (never run on test for tuning)."""
 import json,sys,random,collections,re

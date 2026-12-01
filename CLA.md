@@ -1,7 +1,7 @@
 # CiteLink Contributor Licence Agreement
 
 Thank you for contributing to CiteLink, a project of Phase Innovation
-Tecnologies Pvt Ltd (the "Company").
+Technologies Pvt Ltd (the "Company").
 
 CiteLink is dual-licensed under the GNU Affero General Public License v3.0
 or later and a commercial licence. To keep that dual-licensing model

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-Commercial
-# Copyright (C) 2026 Phase Innovation Tecnologies Pvt Ltd
+# Copyright (C) 2026 Phase Innovation Technologies Pvt Ltd
 
 """List predicted citation groups not in gold (FP) and gold groups missed (FN) for one PDF."""
 import sys, json

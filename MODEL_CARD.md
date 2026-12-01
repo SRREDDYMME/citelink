@@ -121,5 +121,5 @@ journal PDF. There is no GPU requirement.
 
 ## Contact
 
-Phase Innovation Tecnologies Pvt Ltd. Commercial licensing:
+Phase Innovation Technologies Pvt Ltd. Commercial licensing:
 `phaseinnovation@gmail.com`.

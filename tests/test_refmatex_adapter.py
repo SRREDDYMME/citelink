@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-Commercial
-# Copyright (C) 2026 Phase Innovation Tecnologies Pvt Ltd
+# Copyright (C) 2026 Phase Innovation Technologies Pvt Ltd
 
 """integrations/refmatex_adapter.py against a stand-in of RefMateX's refs table."""
 import base64

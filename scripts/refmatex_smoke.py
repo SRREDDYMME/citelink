@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-Commercial
-# Copyright (C) 2026 Phase Innovation Tecnologies Pvt Ltd
+# Copyright (C) 2026 Phase Innovation Technologies Pvt Ltd
 
 """End-to-end check of integrations/refmatex_adapter.py against real RefMateX code.
 

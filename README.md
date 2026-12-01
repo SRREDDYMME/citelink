@@ -16,7 +16,7 @@ download as Microsoft Word (`.docx`) first.
 **Licence.** CiteLink is dual-licensed under the [GNU Affero General
 Public License v3.0 or later](LICENSE) and a
 [commercial licence](COMMERCIAL-LICENSE.md) from Phase Innovation
-Tecnologies Pvt Ltd. Runtime *dependencies* are permissively licensed
+Technologies Pvt Ltd. Runtime *dependencies* are permissively licensed
 (MIT, BSD, Apache-2.0); there is no AGPL third-party code. See
 [LICENSES.md](LICENSES.md) and [NOTICE](NOTICE).
 
@@ -302,7 +302,7 @@ licence. Do not commit it here.
 ## Licensing
 
 CiteLink (source, documentation and the fine-tuned weights) is copyright
-(C) 2026 Phase Innovation Tecnologies Pvt Ltd.
+(C) 2026 Phase Innovation Technologies Pvt Ltd.
 
 - **Open source:** [AGPL-3.0-or-later](LICENSE). If you distribute a
   modified version, or run a modified version as a network service, you

@@ -318,7 +318,7 @@ library id go into the buggy author-year lookup.
 - **Licence.** CiteLink is dual-licensed (AGPL-3.0-or-later OR commercial).
   Shipping it inside a closed-source or permissively licensed paid product
   such as RefMateX requires a commercial licence from Phase Innovation
-  Tecnologies Pvt Ltd; the AGPL would otherwise require the combined work
+  Technologies Pvt Ltd; the AGPL would otherwise require the combined work
   to be offered under the AGPL. The *runtime dependencies* are permissive:
   pypdfium2 (Apache-2.0 / BSD-3), PDFium (BSD-3), onnxruntime (MIT),
   numpy (BSD-3). The full audit, including the libraries bundled inside

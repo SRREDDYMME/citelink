@@ -1,12 +1,12 @@
 # Licences
 
 CiteLink (the source, documentation, and the fine-tuned ONNX weights in
-`models/citelink-int8/`) is copyright (C) 2026 Phase Innovation Tecnologies
+`models/citelink-int8/`) is copyright (C) 2026 Phase Innovation Technologies
 Pvt Ltd, and is dual-licensed:
 
 - [GNU Affero General Public License v3.0 or later](LICENSE), or
 - a [commercial licence](COMMERCIAL-LICENSE.md) from Phase Innovation
-  Tecnologies Pvt Ltd.
+  Technologies Pvt Ltd.
 
 The BERT *base* weights that the tagger was fine-tuned from remain under
 Apache-2.0; see [NOTICE](NOTICE) and [licenses/Apache-2.0.txt](licenses/Apache-2.0.txt).

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-Commercial
-# Copyright (C) 2026 Phase Innovation Tecnologies Pvt Ltd
+# Copyright (C) 2026 Phase Innovation Technologies Pvt Ltd
 
 # Additions for RefMateX.spec (PyInstaller) after vendoring CiteLink with
 # integrations/vendor_into_refmatex.py. No torch, no transformers: the runtime
