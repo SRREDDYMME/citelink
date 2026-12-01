@@ -59,5 +59,4 @@ request, include the following statement:
 
 The Company may refuse contributions that are not covered by this CLA.
 
-Questions: `licensing@<your-domain>` (**TODO:** replace with your real
-licensing contact before announcing the repository).
+Questions: `phaseinnovation@gmail.com`.

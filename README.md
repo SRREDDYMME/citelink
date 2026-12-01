@@ -311,8 +311,7 @@ CiteLink (source, documentation and the fine-tuned weights) is copyright
   want to ship CiteLink inside a closed-source product), you need a
   [commercial licence](COMMERCIAL-LICENSE.md).
 
-Enquire at `licensing@<your-domain>`. **TODO:** replace that placeholder
-with a real contact address before announcing the repository.
+Enquire at `phaseinnovation@gmail.com`.
 
 The BERT base checkpoint remains Apache-2.0; attribution is in
 [NOTICE](NOTICE). Contributions require the [CLA](CLA.md). See

@@ -55,5 +55,4 @@ Tests must use synthetic fixtures only.
   # Copyright (C) 2026 Phase Innovation Tecnologies Pvt Ltd
   ```
 
-Questions about licensing: `licensing@<your-domain>` (**TODO:** replace
-with your real licensing contact before announcing the repository).
+Questions about licensing: `phaseinnovation@gmail.com`.

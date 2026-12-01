@@ -20,14 +20,9 @@ the terms you agree with Phase Innovation Tecnologies Pvt Ltd.
 Contact:
 
 ```
-licensing@<your-domain>
+phaseinnovation@gmail.com
 ```
 
-**TODO:** Replace `licensing@<your-domain>` with your real licensing contact
-email (and update the same placeholder in `README.md`, `CONTRIBUTING.md`,
-`CLA.md` and `MODEL_CARD.md`) before you announce the public repository.
-Do not publish the repo as a finished offering until that address is a
-mailbox you monitor.
 
 Please include your organisation name, a short description of the product,
 and whether you need a licence for distribution, a SaaS service, or both.
